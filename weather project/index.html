@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Weather Checker</h1>
+    
+    <div class="input-group">
+      <input type="text" id="city-input" placeholder="Enter city name">
+      <button id="get-weather-button">Get Weather</button>
+    </div>
+
+    <div id="weather-info" class="hidden">
+      <h2 id="city-name"></h2>
+      <p id="temperature"></p>
+      <p id="description"></p>
+    </div>
+
+    <div id="error-message" class="hidden">
+      <p>Could not fetch weather data. Please try again.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
